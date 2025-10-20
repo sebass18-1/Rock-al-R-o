@@ -1,3 +1,7 @@
+
+
+@media (min-width:1000px) {
+
 body {
     padding: 0;
     margin: 0;
@@ -86,6 +90,8 @@ article h1 {
     margin-top: 10px;
 }
 
+
+
 .artistas {
     background-image: url(imagenes/fondoartistas.PNG);
     background-repeat: no-repeat;
@@ -141,25 +147,169 @@ article h1 {
 
 .entradas {
     text-align: center;
-    margin-top: 250px;
+    margin-top: 200px;
     background-image: url(imagenes/fondoboletas.png);
-    background-position: center top;
+    background-position: center;
     background-repeat: no-repeat;
-    background-position-y: 0cm 20cm;
-    
-    
+    background-size: 50%;
 }
 
-.entradas h2 {
-    
+.entradas article h1 {
     color: white;
 }
 
-.entradas h2 a {
+.entradas h2 {
+    margin: 20px;
+    color: white;
+}
+
+ .entradas h2 a {
     color: white;
 }
 
 footer {
+    margin-top: 10cm;
     color: white;
     text-align: center;
 }
+
+}
+
+@media (max-width: 600px) {
+    main {
+        background-image: url(imagenes/fondocel.png);
+        background-repeat: no-repeat;
+    }
+    body {
+        background-color: black;
+        margin: 0;
+    }
+
+    header {
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: #7b0806; 
+      padding: 10px 0 0 0;
+      height: auto;
+      gap: 0;
+    }
+  
+    .logo {
+      display: flex;
+      justify-content: center;
+      width: 100%;
+    }
+  
+    .logo img {
+      height: 100px;
+      margin-bottom: 5px;
+    }
+  
+    nav {
+      width: 100%;
+      background-color: #7b0806; 
+      text-align: center;
+    }
+  
+    nav ul {
+      display: flex;
+      flex-wrap: wrap; 
+      justify-content: center;
+      align-items: center;
+      gap: 12px 25px; 
+      list-style: none;
+      margin: 0;
+      padding: 10px 0;
+    }
+  
+    nav li {
+      display: inline-block;
+    }
+  
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+    
+    
+  
+    .pagprincipal h1 {
+        color: white;
+    }
+
+    .pagprincipal h2 {
+        color: white;
+    }
+
+    .diciembre1 h2 {
+        color: #7b0806;
+    }
+
+    .diciembre1 li {
+        color: #7b0806;
+    }
+
+    .diciembre2 h2 {
+        color: #7b0806;
+    }
+
+    .diciembre2 li {
+        color: #7b0806;
+    }
+
+    .diciembre1 ul, .diciembre2 ul {
+        list-style: none;
+    }
+
+    .artistas {
+
+        text-align: center;
+        color: white;
+        padding: 30px 0;
+    }
+
+    .contenedor-artistas {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 60px;
+    }
+    
+    .diciembre1, .diciembre2 {
+        flex: 1;
+        max-width: 200px;
+    }
+
+    .entradas {
+        text-align: center;
+        margin-top: 5cm;
+        background-image: url(imagenes/fondoboletas.png);
+        background-repeat: no-repeat;
+        background-position: center ; 
+        background-size: 50%;
+    }
+
+    .entradas h2 {
+        margin: 20px;
+        color: white;
+    }
+    
+    .entradas h2 a {
+        color: white;
+    }
+    
+    footer {
+        margin-top: 10cm;
+        color: white;
+        text-align: center;
+    }
+  
+
+  }
+
+
+
